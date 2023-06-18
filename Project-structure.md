@@ -1,3 +1,13 @@
+# data
+## datasource
+package ini berisi sumber data
+
+### local
+sumber data atau penyedia data lokal, misalnya database
+
+### remote
+sumber data atau penyedia data remote, misalnya dari API
+
 # foundation
 package foundation berisi class2 atau function sbg pondasi dari aplikasi, seperti reusable logic, reusable component, dll
 
