@@ -1,6 +1,8 @@
 ## base
 package base berisi class `BaseViewModel` dan composable function `BaseScreenWrapper`, kalo kamu mau bikin destinasi baru, misalnya `chart` Jadi di `ChartScreen` nya itu di awalanya pake `BaseScreenWrapper`, contoh
 
+# dawd
+
 ```
 @Composable
 fun ChartScreen(...) {
