@@ -1,7 +1,8 @@
+# foundation
+package foundation berisi class2 atau function sbg pondasi dari aplikasi, seperti reusable logic, reusable component, dll
+
 ## base
 package base berisi class `BaseViewModel` dan composable function `BaseScreenWrapper`, kalo kamu mau bikin destinasi baru, misalnya `chart` Jadi di `ChartScreen` nya itu di awalanya pake `BaseScreenWrapper`, contoh
-
-# dawd
 
 ```
 @Composable
