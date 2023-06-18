@@ -8,6 +8,25 @@ sumber data atau penyedia data lokal, misalnya database
 ### remote
 sumber data atau penyedia data remote, misalnya dari API
 
+# model
+berisi data class model / POJO
+
+## networking
+model untuk networking
+
+### request_body
+model untuk RequestBody saat ingin berinteraksi dengan API (GET,PUT,POST,DELETE)
+
+### response
+result model dari API (API response)
+
+# repository
+berisi class repository (implementasi dari interfacenya), contoh `class UserCredentialRepository: IUserCredentialRepository`, interfacenya berada di package `domain/repository`
+
+# domain
+## repository
+berisi interface repository (untuk diimplementasikan ke classnya), contoh `class UserCredentialRepository: IUserCredentialRepository`, classnya berada di package `data/repository`
+
 # foundation
 package foundation berisi class2 atau function sbg pondasi dari aplikasi, seperti reusable logic, reusable component, dll
 
