@@ -27,6 +27,9 @@ berisi class repository (implementasi dari interfacenya), contoh `class UserCred
 ## repository
 berisi interface repository (untuk diimplementasikan ke classnya), contoh `class UserCredentialRepository: IUserCredentialRepository`, classnya berada di package `data/repository`
 
+## use_case
+berisi class untuk mewakili logika bisnis (business logic), seperti CRUD data dari database, api, dll
+
 # foundation
 package foundation berisi class2 atau function sbg pondasi dari aplikasi, seperti reusable logic, reusable component, dll
 
